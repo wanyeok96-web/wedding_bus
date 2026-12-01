@@ -1,6 +1,6 @@
 export const SEAT_COUNT = 27;
 
-export const DEADLINE_ISO = "2026-12-02T13:00:00+09:00";
+export const DEADLINE_ISO = "2026-12-04T23:59:00+09:00";
 
 export const EVENT = {
   dateLabel: "2026년 12월 5일 토요일",

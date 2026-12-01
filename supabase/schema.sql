@@ -1,4 +1,4 @@
--- 결혼식 버스 27석. 마감: 2026-12-02 13:00 Asia/Seoul
+-- 결혼식 버스 27석. 마감: 2026-12-04 23:59 Asia/Seoul
 -- Supabase SQL Editor에서 한 번에 실행합니다.
 
 begin;
@@ -49,7 +49,7 @@ declare
   v_note text;
   v_legs text[];
 begin
-  if (now() at time zone 'Asia/Seoul') >= timestamp '2026-12-02 13:00:00' then
+  if (now() at time zone 'Asia/Seoul') >= timestamp '2026-12-04 23:59:00' then
     return json_build_object('ok', false, 'error', 'closed');
   end if;
 
